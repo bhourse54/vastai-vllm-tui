@@ -1,0 +1,38 @@
+# Local credentials and generated connection state
+.vastai_connection
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Generated per-instance managers
+.deployments/
+
+# Local Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs and temporary output
+*.log
+*.tmp
+tmp/
+
+# Local scratch/archive area
+Recycle/
+
+# Local Obsidian working notes; public docs live at repo root
+.vault/
+
+# Local interpreter selector
+.python-version
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/
+*.swp
